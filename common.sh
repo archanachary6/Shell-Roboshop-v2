@@ -81,4 +81,3 @@ total_time(){
     echo -e "$(timestamp) [INFO] ==== Script completed Execution =====" | tee -a $logs_file    
 }
 
-
