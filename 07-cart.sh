@@ -7,5 +7,5 @@ app_setup
 nodejs_setup
 systemd_setup
 restart_service app_name
-total_time()
+total_time
 

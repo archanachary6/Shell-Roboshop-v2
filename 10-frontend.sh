@@ -30,5 +30,5 @@ validate $? "Nginx Configuration"
 systemctl restart nginx
 validate $? "Restarting nginx"
 
-total_time()
+total_time
 

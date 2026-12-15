@@ -13,4 +13,4 @@ validate $? "Start and Enable MySQL"
 
 mysql_secure_installation --set-root-pass RoboShop@1  &>> $logs_file
 validate $? "Setup MySQL root password"
-total_time()
+total_time

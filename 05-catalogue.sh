@@ -25,5 +25,5 @@ else
     echo -e "$(timestamp) [INFO] Products are already loaded...${Y}SKIPPING${N}"
 fi
 restart_service $app_name
-total_time()
+total_time
 
