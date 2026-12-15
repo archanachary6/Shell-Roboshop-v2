@@ -1,6 +1,6 @@
 #!/bin/bash
 
-app-name=catalogue 
+app_name=catalogue 
 source ./common.sh
 check_root 
 
