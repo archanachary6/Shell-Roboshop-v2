@@ -1,5 +1,5 @@
 #!/bin/bash
-app_name="frontend"
+app_name=frontend
 source ./common.sh
 check_root 
 
