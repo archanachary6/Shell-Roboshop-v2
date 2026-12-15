@@ -16,8 +16,10 @@ check_root(){
     fi
 }
 
-timestamp=$(date +"%F %T")
-echo "Script started execution $timestamp" &>> $logs_file
+timestamp(){
+    date "+%F %T"
+    }
+echo "Script started execution $timestamp" | tee -a $logs_file
 mkdir -p $logs_folder
 
 validate(){
