@@ -9,27 +9,31 @@ R="\e[31m"
 G="\e[32m"
 B="\e[34m"
 N="\e[0m"
+
 check_root(){
     if [ $user_id -ne 0 ]; then
-        echo "Please run this on sudo access"
-        exit1
+        echo "Please run this script with sudo access.."
+        exit 1
     fi
 }
 
 timestamp(){
-    date "+%F %T"
-    }
-echo "Script started execution $timestamp" | tee -a $logs_file
+    date "+%F %T" 
+}
+
 mkdir -p $logs_folder
+
+echo -e "$(timestamp) [INFO] ==== Script started Execution =====" | tee -a $logs_file
 
 validate(){
     if [ $1 -ne 0 ]; then
-        echo -e "${R}${2}..failed${N}" | tee -a $logs_file
+        echo -e "$(timestamp) [ERROR] ${2}..${R}FAILED${N}" | tee -a $logs_file
         exit 1
     else
-        echo -e "${G}${2}..success${N}" | tee -a $logs_file
+        echo -e "$(timestamp) [INFO] ${2}..${G}SUCCESS${N}" | tee -a $logs_file
     fi
 }
+
 nodejs_setup(){
     dnf module disable nodejs -y &>> $logs_file
     dnf module enable nodejs:24 -y &>> $logs_file
@@ -80,4 +84,3 @@ total_time(){
     echo -e "$(timestamp) [INFO] Script completed in $SECONDS seconds" | tee -a $logs_file
     echo -e "$(timestamp) [INFO] ==== Script completed Execution =====" | tee -a $logs_file    
 }
-

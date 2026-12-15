@@ -21,7 +21,7 @@ validate $? "MongoDB configuration updated"
 systemctl restart mongod
 validate $? "MongoDB service restarted"
 
-total_time()
+total_time
  
 
 
