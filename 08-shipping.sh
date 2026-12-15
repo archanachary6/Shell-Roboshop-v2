@@ -26,5 +26,5 @@ systemctl enable shipping &>> $logs_file
 
 systemd_setup
 
-restart_service app_name
+restart_service
 total_time
