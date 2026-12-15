@@ -4,10 +4,9 @@ app-name=catalogue
 source ./common.sh
 check_root 
 
-nodejs_setup()
-
-app_setup() 
-
+app_setup 
+nodejs_setup
+systemd_setup
 cp "$scripts_dir/mongo.repo" /etc/yum.repos.d/mongo.repo
 validate $? "Adding Mongo repo"
 
