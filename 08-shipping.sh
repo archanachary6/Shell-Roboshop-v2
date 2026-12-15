@@ -1,5 +1,5 @@
 #!/bin/bash
-app_name="shipping"
+app_name=shipping
 source ./common.sh
 check_root 
 
