@@ -23,6 +23,7 @@ echo "Product count: $product_count"
 else
     echo -e "$(timestamp) [INFO] Products are already loaded...${Y}SKIPPING${N}"
 fi
-restart_service
+restart 
+
 total_time
 

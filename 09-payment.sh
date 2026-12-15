@@ -6,6 +6,6 @@ check_root
 app_setup
 python_setup
 systemd_setup
-restart_service app_name
+restart 
 total_time
 
