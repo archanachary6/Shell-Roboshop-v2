@@ -59,12 +59,12 @@ app_setup(){
     mkdir -p /app
     validate $? "Creating app directory"
 
-    curl -L -o /tmp/app-name.zip https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/catalogue-v4.zip &>> $logs_file
-    validate $? "Downloading catalogue"
+    curl -L -o /tmp/app-name.zip https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/$app_name-v4.zip &>> $logs_file
+    validate $? "Downloading $app-name"
 
     cd /app
     unzip /tmp/app-name.zip &>> $logs_file
-    validate $? "Unzipping app-name"
+    validate $? "Unzipping $app-name"
 }
 systemd_setup(){
     cp "$scripts_dir/app-name.service" /etc/systemd/system/app-name.service
